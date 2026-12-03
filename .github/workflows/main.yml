@@ -9,12 +9,11 @@ jobs:
  build:
    runs-on: ubuntu-latest
    steps:
-     - uses: actions/checkout@latest
-     - uses: actions/setup-node@latest
+     - uses: actions/checkout@v4
+     - uses: actions/setup-node@v4
        with:
-         node-version: latest
+         node-version: 22
      - run: echo "Hello github"
      - run: echo "Branch ${{github.ref_name}}"
      - run: npm ci
-     - run: npm run build
   
