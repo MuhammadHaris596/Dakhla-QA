@@ -1,7 +1,7 @@
 name: Dakhla
 on : 
   push:
-    branches: :[main]
+    branches :[main]
   pull_request: 
   workflow_dispatch:
 
@@ -10,5 +10,5 @@ jobs:
    runs-on: ubuntu-latest
    steps:
      - run: echo "Hello github"
-     - run: echo "Branch : ${{github.ref_name}}
+     - run: echo "Branch : ${{github.ref_name}} "
   
