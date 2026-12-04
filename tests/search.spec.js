@@ -25,7 +25,7 @@ test('Query Search' ,async({page})=>{
 
 
 
-test.only("University Programs not in list shows no results",async({page})=>{
+test("University Programs not in list shows no results",async({page})=>{
 
     await page.goto('https://dakhla.pk/programs')
 
