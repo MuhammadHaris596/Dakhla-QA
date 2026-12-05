@@ -16,7 +16,7 @@ test.describe('Login page',()=>{
        
       });
 
-      test.only('wrong credientials', async ({ page }) => {
+      test('wrong credientials', async ({ page }) => {
         await page.getByPlaceholder('you@example.com').fill('jawedharis55@gmail.com')
         await page.getByLabel('Password').fill('beta2026')
         await page.getByText('Sign in').click()
